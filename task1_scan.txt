@@ -1,0 +1,78 @@
+# Nmap 7.993 scan initiated [DATE AND TIME REDACTED] as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sS -oN task1_scan.txt [NETWORK IP REDACTED]
+
+Nmap scan report for [IP REDACTED]
+Host is up (0.0025s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+23/tcp   open  telnet
+53/tcp   open  domain
+80/tcp   open  http
+1900/tcp open  upnp
+MAC Address: [MAC REDACTED] (TP-Link Systems)
+
+Nmap scan report for device 2
+Host is up (0.0077s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT     STATE    SERVICE
+9080/tcp filtered glrpc
+MAC Address: [MAC REDACTED] (Unknown)
+
+Nmap scan report for [IP REDACTED]
+Host is up (0.0075s latency).
+All 1000 scanned ports on [IP REDACTED] are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: [MAC REDACTED] (Unknown)
+
+Nmap scan report for device 3
+Host is up (0.0045s latency).
+Not shown: 999 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+3306/tcp open  mysql
+MAC Address: [MAC REDACTED] (Cloud Network Technology Singapore PTE.)
+
+Nmap scan report for [IP REDACTED]
+Host is up (0.12s latency).
+All 1000 scanned ports on [IP REDACTED] are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: [MAC REDACTED] (Unknown)
+
+Nmap scan report for [IP REDACTED]
+Host is up (0.080s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT  STATE    SERVICE
+7/tcp filtered echo
+MAC Address: [MAC REDACTED] (Unknown)
+
+Nmap scan report for [IP REDACTED]
+Host is up (0.011s latency).
+All 1000 scanned ports on [IP REDACTED] are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: [MAC REDACTED] (Unknown)
+
+Nmap scan report for [IP REDACTED]
+Host is up (0.0041s latency).
+Not shown: 998 filtered tcp ports (no-response)
+PORT    STATE SERVICE
+135/tcp open  msrpc
+445/tcp open  microsoft-ds
+MAC Address: [MAC REDACTED] (JiangSu Fulian Communication Technology)
+
+Nmap scan report for [IP REDACTED]
+Host is up (0.024s latency).
+Not shown: 999 filtered tcp ports (no-response)
+PORT      STATE SERVICE
+49152/tcp open  unknown
+MAC Address: [MAC REDACTED] (Intel Corporate)
+
+Nmap scan report for device 1
+Host is up (0.00023s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+2869/tcp open  icslap
+3306/tcp open  mysql
+
+# Nmap done at [DATE AND TIME REDACTED] -- 256 IP addresses ([NETWORK HOST COUNT]) scanned in 107.78 seconds
